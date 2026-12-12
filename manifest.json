@@ -1,20 +1,14 @@
 {
-  "version": 5,
+  "version": 6,
   "articles": [
     "articles/work_after_vacation.json"
   ],
   "images": [
     {
-      "id": "love_new_1",
+      "id": "love_23",
       "theme": "LOVE",
-      "order": 51,
-      "file": "images/love_new_1.png"
-    },
-    {
-      "id": "finance_new_1",
-      "theme": "FINANCE",
-      "order": 52,
-      "file": "images/finance_new_1.png"
+      "order": 50,
+      "file": "images/love_23.png"
     }
   ]
 }
