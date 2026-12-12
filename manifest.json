@@ -1,5 +1,5 @@
 {
-  "version": 83,
+  "version": 93,
   "articles": [
     "articles/work_after_vacation.json",
     "articles/1family_adult_children_boundaries.json",
@@ -85,11 +85,71 @@
     "articles/1work_switching_jobs.json"
     ],
   "images": [
-    {
+        {
+      "id": "love_11",
+      "theme": "LOVE",
+      "order": 25,
+      "file": "images/love_11.png"
+    },
+        {
+      "id": "love_12",
+      "theme": "LOVE",
+      "order": 27,
+      "file": "images/love_12.png"
+    },
+         {
+      "id": "love_13",
+      "theme": "LOVE",
+      "order": 29,
+      "file": "images/love_13.png"
+    },
+         {
+      "id": "love_14",
+      "theme": "LOVE",
+      "order": 32,
+      "file": "images/love_14.png"
+    },
+         {
+      "id": "love_15",
+      "theme": "LOVE",
+      "order": 34,
+      "file": "images/love_15.png"
+    },
+             {
+      "id": "love_16",
+      "theme": "LOVE",
+      "order": 36,
+      "file": "images/love_16.png"
+    },
+                 {
+      "id": "love_17",
+      "theme": "LOVE",
+      "order": 39,
+      "file": "images/love_17.png"
+    },
+                     {
+      "id": "love_18",
+      "theme": "LOVE",
+      "order": 41,
+      "file": "images/love_18.png"
+    },
+                         {
+      "id": "love_19",
+      "theme": "LOVE",
+      "order": 43,
+      "file": "images/love_19.png"
+    },
+          {
       "id": "love_23",
       "theme": "LOVE",
       "order": 52,
       "file": "images/love_23.png"
-    }
+    },
+          {
+      "id": "family_11",
+      "theme": "FAMILY",
+      "order": 27,
+      "file": "images/family_11.png"
+    },
   ]
 }
