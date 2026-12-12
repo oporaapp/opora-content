@@ -1,5 +1,5 @@
 {
-  "version": 93,
+  "version": 101,
   "articles": [
     "articles/work_after_vacation.json",
     "articles/1family_adult_children_boundaries.json",
@@ -151,5 +151,59 @@
       "order": 27,
       "file": "images/family_11.png"
     },
+              {
+      "id": "health_3",
+      "theme": "HEALTH",
+      "order": 6,
+      "file": "images/health_3.png"
+    },
+                  {
+      "id": "health_4",
+      "theme": "HEALTH",
+      "order": 8,
+      "file": "images/health_4.png"
+    },
+                      {
+      "id": "health_5",
+      "theme": "HEALTH",
+      "order": 12,
+      "file": "images/health_5.png"
+    },
+                          {
+      "id": "health_6",
+      "theme": "HEALTH",
+      "order": 14,
+      "file": "images/health_6.png"
+    },
+                              {
+      "id": "health_7",
+      "theme": "HEALTH",
+      "order": 16,
+      "file": "images/health_7.png"
+    },
+                                  {
+      "id": "health_8",
+      "theme": "HEALTH",
+      "order": 18,
+      "file": "images/health_8.png"
+    },
+                                      {
+      "id": "health_9",
+      "theme": "HEALTH",
+      "order": 21,
+      "file": "images/health_9.png"
+    },
+                                          {
+      "id": "health_10",
+      "theme": "HEALTH",
+      "order": 23,
+      "file": "images/health_10.png"
+    },
+                                              {
+      "id": "health_11",
+      "theme": "HEALTH",
+      "order": 25,
+      "file": "images/health_11.png"
+    }
   ]
 }
