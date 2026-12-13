@@ -1,5 +1,5 @@
 {
-  "version": 137,
+  "version": 138,
   "articles": [
     "articles/work_after_vacation.json",
     "articles/1family_adult_children_boundaries.json",
@@ -138,6 +138,24 @@
       "theme": "LOVE",
       "order": 43,
       "file": "images/love_19.png"
+    },
+                             {
+      "id": "love_20",
+      "theme": "LOVE",
+      "order": 45,
+      "file": "images/love_20.png"
+    },
+                                 {
+      "id": "love_21",
+      "theme": "LOVE",
+      "order": 47,
+      "file": "images/love_21.png"
+    },
+     {
+      "id": "love_22",
+      "theme": "LOVE",
+      "order": 49,
+      "file": "images/love_22.png"
     },
        {
       "id": "love_23",
