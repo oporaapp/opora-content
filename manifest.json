@@ -1,5 +1,5 @@
 {
-  "version": 138,
+  "version": 139,
   "articles": [
     "articles/work_after_vacation.json",
     "articles/1family_adult_children_boundaries.json",
@@ -84,8 +84,56 @@
     "articles/1work_saying_goodbye_to_job.json",
     "articles/1work_switching_jobs.json"
     ],
-  "images": [
-        {
+  "images": [    
+    {
+      "id": "love_3",
+      "theme": "LOVE",
+      "order": 6,
+      "file": "images/love_3.png"
+    },
+    {
+      "id": "love_4",
+      "theme": "LOVE",
+      "order": 8,
+      "file": "images/love_4.png"
+    },
+    {
+      "id": "love_5",
+      "theme": "LOVE",
+      "order": 10,
+      "file": "images/love_5.png"
+    },
+    {
+      "id": "love_6",
+      "theme": "LOVE",
+      "order": 13,
+      "file": "images/love_6.png"
+    },
+    {
+      "id": "love_7",
+      "theme": "LOVE",
+      "order": 15,
+      "file": "images/love_7.png"
+    },
+    {
+      "id": "love_8",
+      "theme": "LOVE",
+      "order": 17,
+      "file": "images/love_8.png"
+    },
+    {
+      "id": "love_9",
+      "theme": "LOVE",
+      "order": 19,
+      "file": "images/love_9.png"
+    },
+    {
+      "id": "love_10",
+      "theme": "LOVE",
+      "order": 21,
+      "file": "images/love_10.png"
+    },
+    {
       "id": "love_11",
       "theme": "LOVE",
       "order": 25,
