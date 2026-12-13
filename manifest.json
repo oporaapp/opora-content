@@ -1,5 +1,5 @@
 {
-  "version": 112,
+  "version": 133,
   "articles": [
     "articles/work_after_vacation.json",
     "articles/1family_adult_children_boundaries.json",
@@ -270,17 +270,125 @@
       "order": 49,
       "file": "images/health_22.png"
     },
-                      {
+        {
       "id": "self_3",
       "theme": "SELF",
       "order": 6,
       "file": "images/self_3.png"
     },
-                          {
+          {
       "id": "self_4",
       "theme": "SELF",
       "order": 8,
       "file": "images/self_4.png"
+    },
+       {
+      "id": "self_5",
+      "theme": "SELF",
+      "order": 12,
+      "file": "images/self_5.png"
+    },
+          {
+      "id": "self_6",
+      "theme": "SELF",
+      "order": 14,
+      "file": "images/self_6.png"
+    },
+        {
+      "id": "self_7",
+      "theme": "SELF",
+      "order": 16,
+      "file": "images/self_7.png"
+    },
+       {
+      "id": "self_8",
+      "theme": "SELF",
+      "order": 18,
+      "file": "images/self_8.png"
+    },
+         {
+      "id": "self_9",
+      "theme": "SELF",
+      "order": 21,
+      "file": "images/self_9.png"
+    },
+          {
+      "id": "self_10",
+      "theme": "SELF",
+      "order": 23,
+      "file": "images/self_10.png"
+    },
+             {
+      "id": "self_11",
+      "theme": "SELF",
+      "order": 25,
+      "file": "images/self_11.png"
+    },
+      {
+      "id": "self_12",
+      "theme": "SELF",
+      "order": 27,
+      "file": "images/self_12.png"
+    },
+          {
+      "id": "self_13",
+      "theme": "SELF",
+      "order": 29,
+      "file": "images/self_13.png"
+    },
+              {
+      "id": "self_14",
+      "theme": "SELF",
+      "order": 32,
+      "file": "images/self_14.png"
+    },
+                  {
+      "id": "self_15",
+      "theme": "SELF",
+      "order": 34,
+      "file": "images/self_15.png"
+    },
+                      {
+      "id": "self_16",
+      "theme": "SELF",
+      "order": 36,
+      "file": "images/self_16.png"
+    },
+                          {
+      "id": "self_17",
+      "theme": "SELF",
+      "order": 38,
+    "file": "images/self_17.png"
+    },
+      {
+      "id": "self_18",
+      "theme": "SELF",
+      "order": 40,
+    "file": "images/self_18.png"
+    },
+    {
+      "id": "self_19",
+      "theme": "SELF",
+      "order": 42,
+    "file": "images/self_19.png"
+    },
+    {
+      "id": "self_20",
+      "theme": "SELF",
+      "order": 45,
+    "file": "images/self_20.png"
+    },
+    {
+      "id": "self_21",
+      "theme": "SELF",
+      "order": 47,
+    "file": "images/self_21.png"
+    },
+    {
+      "id": "self_22",
+      "theme": "SELF",
+      "order": 49,
+    "file": "images/self_22.png"
     }
   ]
-}
+}/
